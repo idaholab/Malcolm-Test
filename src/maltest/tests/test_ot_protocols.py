@@ -26,6 +26,7 @@ UPLOAD_ARTIFACTS = [
     "pcap/protocols/GENISYS.pcap",
     "pcap/protocols/HARTIP.pcap",
     "pcap/protocols/ICCP.pcap",
+    "pcap/protocols/IEC104.pcap",
     "pcap/protocols/MMS.pcap",
     "pcap/protocols/Modbus.pcap",
     "pcap/protocols/MQTT.pcap",
